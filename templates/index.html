@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pill Reminder</title>
+
+<style>
+body{font-family:Arial;background:#f4f4f4;text-align:center}
+.box{background:white;padding:20px;margin:50px auto;width:350px;border-radius:10px;box-shadow:0px 0px 10px gray}
+input,select{width:90%;padding:10px;margin:10px}
+button{padding:10px 20px;background:#28a745;color:white;border:none}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Pill Reminder</h2>
+
+<form method="POST">
+
+<label>Select Mode:</label><br>
+
+<select name="mode">
+<option value="single" {% if mode=='single' %}selected{% endif %}>Single Medicine</option>
+<option value="multiple" {% if mode=='multiple' %}selected{% endif %}>Multiple Medicines</option>
+</select>
+
+<input type="text" name="name" placeholder="Enter medicine name" required>
+<input type="time" name="time" required>
+
+<button>Add Reminder</button>
+
+</form>
+
+<h3>Scheduled Medicines</h3>
+
+<ul>
+{% for med in meds %}
+<li>{{med.name}} at {{med.time}}</li>
+{% endfor %}
+</ul>
+
+</div>
+
+</body>
+</html>
