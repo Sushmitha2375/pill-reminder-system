@@ -1,0 +1,1 @@
+A Pill Reminder is a system that alerts users to take medicines on time. It sends notifications based on schedules, helps track doses, and reduces missed or incorrect medication. It improves adherence and supports better health management, especially for elderly and busy individuals.
